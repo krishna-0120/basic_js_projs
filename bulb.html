@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <title>Bulb On/Off</title>
+        <style>
+            body{
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div>
+            <img id="bulb" src="bulb_off.png" width="400px">
+        </div>
+        <br>
+        <button onclick="bulbOn()">Turn On</button>
+        <button onclick="bulbOff()">Turn Off</button>
+        <script>
+            function bulbOn(){
+                document.getElementById("bulb").src="bulb_on.png";
+            }
+            function bulbOff(){
+                document.getElementById("bulb").src="bulb_off.png";
+            }
+        </script>
+    </body>
+</html>

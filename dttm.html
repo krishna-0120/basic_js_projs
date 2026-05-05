@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <title>Bulb On/Off</title>
+        <style>
+            body{
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 id="op"></h1>
+        <h1 id="op1"></h1>
+        <h1 id="op2"></h1>
+        <script>
+            function dayTm(){
+                let now = new Date;
+                let now_tm = now.toLocaleTimeString();
+                let now_date = now.toLocaleDateString();
+                let now_day = now.toLocaleDateString('en-US',{weekday:'long'});
+                document.getElementById("op").innerText=now_tm;
+                document.getElementById("op1").innerText=now_date;
+                document.getElementById("op2").innerText=now_day;
+            }
+            setInterval(dayTm,1000);
+        </script>
+    </body>
+</html>

@@ -1,0 +1,53 @@
+<html>
+    <head>
+        <title>Simple Calc</title>
+        <style>
+            body{
+                text-align: center;
+            }
+            div{
+                background-color: rgb(122, 238, 238);
+                text-align: center;
+                border: 2px solid black;
+                width: 500px;
+                height: 250px;
+            }
+        </style>
+    </head>
+    <body>
+        <div>
+            <h1>Simple Calculator 🧮</h1>
+        <input id="ip1" type="number" >
+        <input id="ip2" type="number">
+        <br><br>
+        <button onclick="Calcu('+')">Add ➕</button>
+        <button onclick="Calcu('-')">Sub ➖</button>
+        <button onclick="Calcu('*')">Mul ✖️</button>
+        <button onclick="Calcu('/')">Div ➗</button>
+        <h3 id="op"></h3>
+        </div>
+        
+        <script>
+            function Calcu(op){
+                let val1 = Number(document.getElementById("ip1").value);
+                let val2 = Number(document.getElementById("ip2").value);
+                if(op == "+"){
+                    let ans = val1+val2;
+                    document.getElementById('op').innerText=ans;
+                }
+                else if(op == "-"){
+                    let ans = val1-val2;
+                    document.getElementById('op').innerText=ans;
+                }
+                else if(op == "*"){
+                    let ans = val1*val2;
+                    document.getElementById('op').innerText=ans;
+                }
+                else if(op == "/"){
+                    let ans = val1/val2;
+                    document.getElementById('op').innerText=ans;
+                }
+            }
+        </script>
+    </body>
+</html>
